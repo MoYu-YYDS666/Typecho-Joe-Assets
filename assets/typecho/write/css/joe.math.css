@@ -1,0 +1,185 @@
+/* Joe 主题 - 编辑器数学公式样式 */
+/* 工具栏按钮沿用 .cm-tools-item 原生样式，只补充图标填充色 */
+.cm-container .cm-tools .cm-tools-item.joe-math-tool svg {
+	fill: #9da5b4;
+	transition: fill .25s;
+}
+
+.cm-container .cm-tools .cm-tools-item.joe-math-tool:hover svg {
+	fill: rgba(255, 255, 255, .75);
+}
+
+.joe-math-modal {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	z-index: 99999;
+	display: none;
+	align-items: center;
+	justify-content: center;
+}
+
+.joe-math-modal.active {
+	display: flex;
+}
+
+.joe-math-modal__mask {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, .45);
+}
+
+.joe-math-modal__box {
+	position: relative;
+	width: 520px;
+	max-width: calc(100% - 30px);
+	max-height: calc(100% - 60px);
+	display: flex;
+	flex-direction: column;
+	background: #fff;
+	color: #606266;
+	border-radius: 6px;
+	box-shadow: 0 6px 24px rgba(0, 0, 0, .18);
+	overflow: hidden;
+	font-size: 14px;
+}
+
+.joe-math-modal__header {
+	padding: 12px 18px;
+	border-bottom: 1px solid #e4e7ed;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.joe-math-modal__title {
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.joe-math-modal__close {
+	font-size: 20px;
+	line-height: 1;
+	cursor: pointer;
+	color: #909399;
+}
+
+.joe-math-modal__close:hover {
+	color: #606266;
+}
+
+.joe-math-modal__body {
+	padding: 16px 18px;
+	overflow-y: auto;
+}
+
+.joe-math-modal__row {
+	display: flex;
+	align-items: center;
+	margin-bottom: 12px;
+}
+
+.joe-math-modal__label {
+	margin-right: 10px;
+	white-space: nowrap;
+}
+
+.joe-math-modal__mode {
+	flex: 1;
+	height: 34px;
+	padding: 0 10px;
+	border: 1px solid #dcdfe6;
+	border-radius: 3px;
+	color: #606266;
+	background: #fff;
+	outline: none;
+}
+
+.joe-math-modal__input {
+	width: 100%;
+	height: 96px;
+	box-sizing: border-box;
+	padding: 8px 10px;
+	border: 1px solid #dcdfe6;
+	border-radius: 3px;
+	color: #606266;
+	font-family: Menlo, Consolas, monospace;
+	font-size: 13px;
+	line-height: 1.6;
+	resize: vertical;
+	outline: none;
+}
+
+.joe-math-modal__input:focus {
+	border-color: #409eff;
+}
+
+.joe-math-modal__preview {
+	margin-top: 12px;
+	min-height: 56px;
+	padding: 12px;
+	border: 1px dashed #dcdfe6;
+	border-radius: 3px;
+	background: #fafafa;
+	overflow-x: auto;
+	text-align: center;
+}
+
+.joe-math-modal__empty {
+	color: #a8abb2;
+	font-size: 13px;
+}
+
+.joe-math-modal__error {
+	color: #f56c6c;
+	font-size: 13px;
+	word-break: break-all;
+}
+
+.joe-math-modal__tips {
+	margin-top: 10px;
+	color: #a8abb2;
+	font-size: 12px;
+	line-height: 1.7;
+}
+
+.joe-math-modal__footer {
+	padding: 12px 18px;
+	border-top: 1px solid #e4e7ed;
+	display: flex;
+	justify-content: flex-end;
+}
+
+.joe-math-modal__btn {
+	margin-left: 10px;
+	height: 34px;
+	padding: 0 18px;
+	border-radius: 3px;
+	border: 1px solid #dcdfe6;
+	background: #fff;
+	color: #606266;
+	cursor: pointer;
+	outline: none;
+}
+
+.joe-math-modal__btn:hover {
+	color: #409eff;
+	border-color: #c6e2ff;
+}
+
+.joe-math-modal__btn--ok {
+	background: #409eff;
+	border-color: #409eff;
+	color: #fff;
+}
+
+.joe-math-modal__btn--ok:hover {
+	background: #66b1ff;
+	border-color: #66b1ff;
+	color: #fff;
+}
