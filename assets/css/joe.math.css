@@ -1,0 +1,36 @@
+/* Joe 主题 - 前台数学公式样式 */
+.joe_detail__article .katex {
+	font-size: 1.06em;
+}
+
+.joe_detail__article .joe-math-block {
+	display: block;
+	margin: 16px 0;
+	text-align: center;
+	overflow-x: auto;
+	overflow-y: hidden;
+}
+
+.joe_detail__article .joe-math-block::-webkit-scrollbar {
+	height: 6px;
+}
+
+.joe_detail__article .joe-math-block::-webkit-scrollbar-thumb {
+	background: rgba(0, 0, 0, .15);
+	border-radius: 3px;
+}
+
+.joe_detail__article .joe-math-inline {
+	display: inline-block;
+	vertical-align: baseline;
+}
+
+.joe_detail__article .katex-error {
+	color: #f56c6c !important;
+	font-size: 14px;
+}
+
+/* 夜间模式下的公式配色跟随文字颜色 */
+html[data-night="night"] .joe_detail__article .katex {
+	color: inherit;
+}
